@@ -1,0 +1,14 @@
+{
+  "version": 2,
+  "name": "vtest",
+  "functions": {
+    "api/project.js": {
+      "memory": 128,
+      "maxDuration": 60
+    }
+  },
+  "rewrites": [
+    { "source": "/(.*)", "destination": "/api/project" }
+  ],
+  "trailingSlash": false
+}
